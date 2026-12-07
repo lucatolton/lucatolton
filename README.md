@@ -35,10 +35,7 @@ I enjoy developing practical software, experimenting with new technologies and b
 
 ### Currently Working On
 
-- Developing and maintaining personal software projects.
-- Exploring full-stack application development.
-- Building and maintaining self-hosted infrastructure.
-- Expanding my knowledge of software engineering and systems administration.
+- Learning C#
 
 ### Certifications
 
